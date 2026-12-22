@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Your Little Bear kit</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<style>@font-face{font-family:Fredoka;font-weight:500 700;font-display:swap;src:url(fredoka-latin-600-normal.woff2) format("woff2")}@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(nunito-latin-400-normal.woff2) format("woff2")}@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(nunito-latin-700-normal.woff2) format("woff2")}</style>
+<style>*{box-sizing:border-box}body{margin:0;background:#e6ddfb;color:#3d3156;font:18px/1.55 Nunito,system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:36px 20px 60px}h1,h2{font-family:Fredoka,sans-serif;line-height:1.1}h1{font-size:38px;margin:0 0 12px}h2{font-size:24px;margin:34px 0 8px}
+.b{display:block;background:#d63f5c;color:#fff;text-align:center;font-weight:700;font-size:20px;text-decoration:none;padding:16px;border-radius:999px;margin:22px 0 10px}
+.b:focus-visible{outline:3px solid #3d3156;outline-offset:3px}ol{padding-left:22px}li{margin:8px 0}a{color:inherit}</style></head><body><main>
+<h1>Thank you! Your kit is ready.</h1><p id="n"></p><a class="b" id="d" href="#">Download my PDF</a><p><a id="v" href="#">Open it in the browser instead</a></p>
+<h2>Save it now</h2><p>Your receipt comes from Stripe and does not include the file. Download the PDF, or bookmark this page.</p>
+<h2>How to print</h2><ol><li>Open the PDF and choose US Letter paper.</li><li>Pick "Fit to page" and print in color if you can.</li><li>Use cardstock for the cards. Slide charts into a sheet protector to reuse them with a dry-erase marker.</li></ol>
+</main>
+<script>{const K={potty:"Little Bear's Potty Training & Toddler Routine Bundle, 11 pages",feelings:"Little Bear's Big Feelings & Calm-Down Kit, 12 pages",mealtime:"Little Bear's Happy Mealtime & Try-New-Foods Kit, 12 pages"};
+const q=new URLSearchParams(location.search),k=K[q.get('kit')],f=q.get('f'),$=i=>document.getElementById(i);
+if(k&&/^[\w-]{25,60}$/.test(f||'')){$('n').textContent=k;$('d').href='https://drive.google.com/uc?export=download&id='+f;$('v').href='https://drive.google.com/file/d/'+f+'/view'}
+else{document.querySelector('h1').textContent='Your download page';$('n').textContent='Open this page from your checkout confirmation to get your kit.';$('d').remove();$('v').remove()}}</script></body></html>
